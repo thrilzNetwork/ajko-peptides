@@ -1,0 +1,13 @@
+AJKO Group — Approved Peptide Distribution Network
+
+AJKO Group operates a research-use-only peptide directory and verified provider network connecting researchers, clinicians, and licensed health professionals with research-grade compound suppliers across the United States.
+
+The platform serves two primary audiences: Researchers and practitioners seeking verified peptide compound information, and licensed healthcare providers who offer peptide therapy and research protocols. AJKO Group does not sell peptides directly, does not handle prescriptions, and does not display pricing. The platform is purely informational and referral-based.
+
+Key capabilities include a categorized peptide research directory organized by therapeutic area (Weight Management, Sexual Health, Recovery & Wellness, Anti-Aging & Longevity, Hormone Optimization, Immunity, Cognitive Health). Each compound entry includes research context, available forms, and purity verification standards. The provider network allows location-based searches for board-certified professionals experienced in peptide protocols.
+
+The provider vetting process requires: valid medical license, NPI number verification, compliance with state peptide therapy regulations, and peer review of peptide protocol experience. Providers are rated by patient outcomes and research community feedback.
+
+The platform is built on React, Vite, and Tailwind CSS. It is bilingual (English/Spanish) to serve the US Hispanic research community. All compounds listed are for in-vitro research use only. Not FDA approved. Not for human consumption.
+
+For more information, visit https://ajko-peptides.vercel.app or contact info@ajkogroup.com

@@ -1,0 +1,18 @@
+{
+  "name": "AJKO Group",
+  "short_name": "AJKO Group",
+  "description": "Verified peptide suppliers and licensed health professionals. Research-use only.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7B2D8E",
+  "icons": [
+    {
+      "src": "/ajko-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
