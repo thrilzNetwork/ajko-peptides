@@ -4,6 +4,7 @@ import { useLang } from '../i18n'
 import { categories, peptides } from '../data/peptides'
 import TrustBadges from '../components/TrustBadges'
 import ComparisonTable from '../components/ComparisonTable'
+import CompetitorTable from '../components/CompetitorTable'
 import {
   FlaskConical, ShieldCheck, MapPin, Beaker, ArrowRight,
   Calendar, Users, Microscope, CheckCircle, ChevronRight,
